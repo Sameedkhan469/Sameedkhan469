@@ -31,7 +31,7 @@
 <img src="assets/divider.svg" width="100%" alt="" />
 
 <div align="center">
-  <img src="assets/title-stack.svg" width="100%" alt="Technology stack" />
+  <img src="assets/title-toolkit.svg" width="100%" alt="Technology stack" />
   <img src="assets/tech-constellation.svg" width="100%" alt="AWS Azure Terraform Docker Kubernetes Jenkins GitHub Actions Prometheus Grafana Linux Git" />
 </div>
 
@@ -68,16 +68,16 @@
 <img src="assets/divider.svg" width="100%" alt="" />
 
 <div align="center">
-  <img src="assets/title-projects.svg" width="100%" alt="Featured projects" />
-  <img src="assets/project-console.svg" width="100%" alt="Featured Cloud and DevOps projects" />
+  <img src="assets/title-work.svg" width="100%" alt="Featured projects" />
+  <img src="assets/github-stats.svg" width="100%" alt="Featured Cloud and DevOps projects" />
 </div>
 
 <p align="center">
-  <a href="https://github.com/Sameedkhan469/sameed-ecommerce-aws-terraform"><img src="assets/project-01-aws-ecommerce.svg" width="49%" alt="AWS E-Commerce Infrastructure with Terraform" /></a>
-  <a href="https://github.com/Sameedkhan469/Terraform-Three-Tier-Project"><img src="assets/project-02-three-tier.svg" width="49%" alt="Terraform Three-Tier AWS Architecture" /></a>
+  <a href="https://github.com/Sameedkhan469/sameed-ecommerce-aws-terraform"><img src="assets/project-ecommerce.svg" width="49%" alt="AWS E-Commerce Infrastructure with Terraform" /></a>
+  <a href="https://github.com/Sameedkhan469/Terraform-Three-Tier-Project"><img src="assets/project-three-tier.svg" width="49%" alt="Terraform Three-Tier AWS Architecture" /></a>
   <br/>
-  <a href="https://github.com/Sameedkhan469/Grafana-Prometheus"><img src="assets/project-03-monitoring.svg" width="49%" alt="Grafana and Prometheus Monitoring" /></a>
-  <a href="https://github.com/Sameedkhan469/Cloud-Native-DevOps-Platform"><img src="assets/project-04-cloud-native.svg" width="49%" alt="Cloud Native DevOps Platform" /></a>
+  <a href="https://github.com/Sameedkhan469/Grafana-Prometheus"><img src="assets/project-monitoring.svg" width="49%" alt="Grafana and Prometheus Monitoring" /></a>
+  <a href="https://github.com/Sameedkhan469/Cloud-Native-DevOps-Platform"><img src="assets/project-eks.svg" width="49%" alt="Cloud Native DevOps Platform" /></a>
 </p>
 
 <p align="center">
@@ -114,8 +114,8 @@
 <img src="assets/divider.svg" width="100%" alt="" />
 
 <div align="center">
-  <img src="assets/title-activity.svg" width="100%" alt="GitHub activity" />
-  <img src="assets/activity.svg" width="100%" alt="GitHub activity dashboard" />
+  <img src="assets/title-commits.svg" width="100%" alt="GitHub activity" />
+  <img src="assets/contribution-heatmap.svg" width="100%" alt="GitHub activity dashboard" />
 </div>
 
 <div align="center">
@@ -131,19 +131,19 @@
 
 <!--START_SECTION:metrics-->
 <div align="center">
-  <img src="assets/metrics.svg" width="100%" alt="Live GitHub metrics" />
+  <img src="assets/github-stats.svg" width="100%" alt="Live GitHub metrics" />
 </div>
 <!--END_SECTION:metrics-->
 
 <div align="center">
-  <img src="assets/generated/activity-graph.svg" width="100%" alt="Contribution activity graph" />
+  <img src="assets/github-jet.svg" width="100%" alt="Contribution activity graph" />
 </div>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
 <div align="center">
   <img src="assets/title-connect.svg" width="100%" alt="Connect" />
-  <img src="assets/connect.svg" width="100%" alt="Contact Sameed Khan" />
+  <img src="assets/footer-signature.svg" width="100%" alt="Contact Sameed Khan" />
 </div>
 
 <p align="center">
