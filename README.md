@@ -15,12 +15,6 @@
   <img src="https://komarev.com/ghpvc/?username=Sameedkhan469&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views" />
 </p>
 
-<p align="center">
-  <strong>Cloud &amp; DevOps Engineer | AWS • Azure • Terraform • Docker • Kubernetes • CI/CD • Linux</strong><br/>
-  Switching fully to DevOps — building cloud infrastructure through hands-on projects and labs.<br/>
-  <strong>Open to Junior DevOps / Cloud roles in Bengaluru, Hyderabad or remote India.</strong>
-</p>
-
 <img src="assets/divider.svg" width="100%" alt="" />
 
 <div align="center">
@@ -134,10 +128,6 @@
   <img src="assets/github-stats.svg" width="100%" alt="Live GitHub metrics" />
 </div>
 <!--END_SECTION:metrics-->
-
-<div align="center">
-  <img src="assets/github-jet.svg" width="100%" alt="Contribution activity graph" />
-</div>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
